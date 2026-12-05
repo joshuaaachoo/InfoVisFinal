@@ -1,0 +1,12 @@
+teams: read 11 rows
+teams: average_game_duration treated as decimal minutes (values like 30.9 and 34.7 cannot be mm.ss).
+teams: kept 11 rows, none dropped
+champions: read 104 rows
+champions: dropped 3 with 0 games and missing rates: Kennen, Rek'Sai, Malphite
+champions: kept 101 rows; 38 have fewer than 5 games and are flagged low_sample (faded in the views, not removed)
+champions: tiers -> High: 24, Medium: 26, Low: 51
+champions: win_rate is only counted in games where the champion was picked, so heavily banned champions can have noisy win rates
+players: read 710 player-game rows
+players: renamed team 'LYON (2024 American Team)' to 'LYON' to match the team table
+players: team wins, game counts and per-champion pick counts match the other tables
+players: 454 team-champion pairs (Bilibili Gaming: 49, Deep Cross Gaming: 24, FURIA: 25, G2 Esports: 48, Hanwha Life Esports: 59, Karmine Corp: 31, LYON: 53, T1: 53, Team Liquid: 41, Team Secret Whales: 32, Top Esports: 39)

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contested Picks and Kill Stats: MSI 2026</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <h1>Contested Picks and Kill Stats: MSI 2026</h1>
+    <p class="lede">Which teams won more or fewer games than their kills suggest, and did the most contested champions actually win?</p>
+  </header>
+
+  <div class="controls" role="group" aria-label="Controls">
+    <label for="min-games">Fade champions with fewer than <output id="min-games-out" for="min-games">5</output> games</label>
+    <input type="range" id="min-games" min="1" max="10" step="1" value="5">
+    <button type="button" id="reset">Reset selection</button>
+    <span id="status" role="status"></span>
+  </div>
+
+  <p id="readout" class="readout" aria-live="polite">Select a team or a champion to see its details. Press Escape to clear.</p>
+
+  <p id="filter-note" class="readout" aria-live="polite"></p>
+
+  <main class="grid">
+    <section class="panel" aria-labelledby="h-team">
+      <h2 id="h-team">1. Team scatterplot</h2>
+      <p class="hint">Win rate vs. kill/death ratio. Size = games played. Click a team to filter the treemap and champion scatterplot.</p>
+      <div id="team-scatter" class="view"></div>
+    </section>
+    <section class="panel" aria-labelledby="h-play">
+      <h2 id="h-play">2. Playstyle panel</h2>
+      <p class="hint">Every team is a dot. Click one to select it, same as in the team scatterplot.</p>
+      <div id="playstyle" class="view"></div>
+    </section>
+    <section class="panel" aria-labelledby="h-tree">
+      <h2 id="h-tree">3. Champion treemap</h2>
+      <p class="hint" id="treemap-hint"></p>
+      <div id="treemap" class="view"></div>
+      <div id="treemap-legend" class="legend"></div>
+    </section>
+    <section class="panel" aria-labelledby="h-champ">
+      <h2 id="h-champ">4. Champion scatterplot</h2>
+      <p class="hint" id="champ-hint"></p>
+      <div id="champion-scatter" class="view view-short"></div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>Data: <a href="https://www.kaggle.com/datasets/stuker/league-of-legends-msi-2026/data">League of Legends MSI 2026</a> (Kaggle). Team and champion tables are tournament aggregates, and the player table lists who played which champion in each of the 71 games (no opponent pairing, stage or patch). Champion win rates count only games where the champion was picked. Patterns are descriptive, not general rules.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

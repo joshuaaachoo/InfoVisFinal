@@ -1,0 +1,455 @@
+team,champion,games_played,wins,kills,deaths,assists
+Bilibili Gaming,Ezreal,4,3,20,8,35
+Bilibili Gaming,Renekton,4,2,5,18,20
+Bilibili Gaming,Bard,3,2,0,8,38
+Bilibili Gaming,Jarvan IV,3,3,16,4,38
+Bilibili Gaming,Mel,3,1,11,9,11
+Bilibili Gaming,Naafiri,3,2,21,12,27
+Bilibili Gaming,Ryze,3,3,17,4,17
+Bilibili Gaming,Shen,3,2,3,7,44
+Bilibili Gaming,Skarner,3,0,3,17,16
+Bilibili Gaming,Alistar,2,2,3,3,23
+Bilibili Gaming,Ashe,2,2,9,5,18
+Bilibili Gaming,Aurora,2,0,9,6,11
+Bilibili Gaming,Cassiopeia,2,2,11,1,16
+Bilibili Gaming,Gnar,2,2,6,1,9
+Bilibili Gaming,Jax,2,2,9,0,10
+Bilibili Gaming,Jayce,2,1,2,5,11
+Bilibili Gaming,K'Sante,2,1,4,7,15
+Bilibili Gaming,Kindred,2,1,6,6,12
+Bilibili Gaming,Neeko,2,1,6,7,25
+Bilibili Gaming,Orianna,2,2,18,2,30
+Bilibili Gaming,Rumble,2,2,4,6,15
+Bilibili Gaming,Seraphine,2,2,3,7,34
+Bilibili Gaming,Taliyah,2,1,4,5,18
+Bilibili Gaming,Vi,2,1,5,8,22
+Bilibili Gaming,Viktor,2,0,10,5,18
+Bilibili Gaming,Aatrox,1,0,5,3,6
+Bilibili Gaming,Ahri,1,1,6,4,6
+Bilibili Gaming,Akali,1,1,10,1,3
+Bilibili Gaming,Ambessa,1,1,6,2,6
+Bilibili Gaming,Annie,1,1,3,0,8
+Bilibili Gaming,Caitlyn,1,0,1,4,4
+Bilibili Gaming,Camille,1,1,1,5,9
+Bilibili Gaming,Elise,1,0,3,6,5
+Bilibili Gaming,Gwen,1,0,3,6,1
+Bilibili Gaming,Lee Sin,1,1,7,0,10
+Bilibili Gaming,Leona,1,1,1,3,19
+Bilibili Gaming,Lucian,1,1,7,2,6
+Bilibili Gaming,Miss Fortune,1,0,3,7,10
+Bilibili Gaming,Nocturne,1,1,3,1,10
+Bilibili Gaming,Pantheon,1,1,4,3,10
+Bilibili Gaming,Poppy,1,0,4,5,9
+Bilibili Gaming,Qiyana,1,1,3,0,8
+Bilibili Gaming,Rakan,1,0,0,1,4
+Bilibili Gaming,Swain,1,1,8,0,9
+Bilibili Gaming,Syndra,1,1,3,1,2
+Bilibili Gaming,Varus,1,1,4,3,10
+Bilibili Gaming,Vel'Koz,1,1,3,0,4
+Bilibili Gaming,Xayah,1,0,4,2,1
+Bilibili Gaming,Ziggs,1,0,5,2,6
+Deep Cross Gaming,Camille,2,0,4,13,12
+Deep Cross Gaming,Jarvan IV,2,0,4,13,9
+Deep Cross Gaming,Jax,2,0,1,9,5
+Deep Cross Gaming,Jhin,2,0,5,8,10
+Deep Cross Gaming,Nautilus,2,0,1,13,11
+Deep Cross Gaming,Senna,2,0,5,9,12
+Deep Cross Gaming,Ambessa,1,0,2,6,4
+Deep Cross Gaming,Cassiopeia,1,0,2,4,2
+Deep Cross Gaming,Ezreal,1,0,3,2,6
+Deep Cross Gaming,Galio,1,0,2,4,4
+Deep Cross Gaming,Gnar,1,0,1,4,7
+Deep Cross Gaming,Kalista,1,0,3,6,3
+Deep Cross Gaming,LeBlanc,1,0,3,6,0
+Deep Cross Gaming,Lee Sin,1,0,4,5,4
+Deep Cross Gaming,Olaf,1,0,6,5,9
+Deep Cross Gaming,Orianna,1,0,4,3,1
+Deep Cross Gaming,Pyke,1,0,4,5,6
+Deep Cross Gaming,Qiyana,1,0,2,5,3
+Deep Cross Gaming,Rakan,1,0,0,2,7
+Deep Cross Gaming,Rumble,1,0,2,5,1
+Deep Cross Gaming,Ryze,1,0,4,6,5
+Deep Cross Gaming,Sion,1,0,1,4,6
+Deep Cross Gaming,Taliyah,1,0,4,6,6
+Deep Cross Gaming,Wukong,1,0,0,3,3
+FURIA,Aurora,2,0,13,11,16
+FURIA,Cassiopeia,2,0,14,3,10
+FURIA,Rell,2,0,1,10,26
+FURIA,Ryze,2,0,3,7,13
+FURIA,Sion,2,0,2,7,12
+FURIA,Aatrox,1,0,3,3,1
+FURIA,Ahri,1,0,1,3,3
+FURIA,Ambessa,1,0,3,4,10
+FURIA,Bard,1,0,1,4,4
+FURIA,Ezreal,1,0,1,2,4
+FURIA,Gnar,1,0,3,4,8
+FURIA,Jhin,1,0,14,7,5
+FURIA,Karma,1,0,2,3,18
+FURIA,Lee Sin,1,0,4,3,3
+FURIA,Lucian,1,0,1,3,0
+FURIA,Milio,1,0,0,3,4
+FURIA,Naafiri,1,0,5,5,10
+FURIA,Nasus,1,0,8,3,9
+FURIA,Olaf,1,0,2,5,2
+FURIA,Ornn,1,0,2,2,3
+FURIA,Senna,1,0,2,6,16
+FURIA,Seraphine,1,0,3,4,18
+FURIA,Sylas,1,0,2,5,1
+FURIA,Vi,1,0,2,5,14
+FURIA,Xin Zhao,1,0,1,5,4
+G2 Esports,Syndra,4,2,23,17,22
+G2 Esports,Anivia,3,2,15,6,28
+G2 Esports,Ashe,3,1,3,15,21
+G2 Esports,Lulu,3,0,0,18,17
+G2 Esports,Xin Zhao,3,1,10,15,25
+G2 Esports,Yasuo,3,0,6,20,7
+G2 Esports,Yunara,3,0,5,14,9
+G2 Esports,Cassiopeia,2,0,4,9,4
+G2 Esports,Ezreal,2,1,10,7,7
+G2 Esports,Jarvan IV,2,1,2,7,25
+G2 Esports,Karma,2,1,2,16,19
+G2 Esports,Kled,2,2,20,7,21
+G2 Esports,Lucian,2,2,7,4,8
+G2 Esports,Nautilus,2,0,1,15,19
+G2 Esports,Pantheon,2,1,6,3,10
+G2 Esports,Seraphine,2,0,3,11,14
+G2 Esports,Skarner,2,1,9,6,28
+G2 Esports,Twisted Fate,2,1,4,9,10
+G2 Esports,Wukong,2,0,4,13,4
+G2 Esports,Ahri,1,0,4,6,2
+G2 Esports,Aurora,1,0,3,3,5
+G2 Esports,Bard,1,1,1,1,13
+G2 Esports,Braum,1,0,0,4,8
+G2 Esports,Cho'Gath,1,1,5,0,6
+G2 Esports,Gnar,1,1,4,2,6
+G2 Esports,Jayce,1,0,1,3,2
+G2 Esports,K'Sante,1,0,2,5,1
+G2 Esports,LeBlanc,1,0,2,6,3
+G2 Esports,Lee Sin,1,0,2,5,2
+G2 Esports,Leona,1,1,0,6,17
+G2 Esports,Mel,1,1,13,4,10
+G2 Esports,Milio,1,1,0,5,7
+G2 Esports,Olaf,1,0,6,3,2
+G2 Esports,Orianna,1,0,3,3,2
+G2 Esports,Poppy,1,1,8,3,15
+G2 Esports,Rakan,1,1,2,2,24
+G2 Esports,Rell,1,1,2,4,21
+G2 Esports,Renata Glasc,1,0,0,5,13
+G2 Esports,Rumble,1,0,0,2,3
+G2 Esports,Ryze,1,0,3,5,7
+G2 Esports,Sivir,1,1,3,3,15
+G2 Esports,Varus,1,0,6,5,8
+G2 Esports,Vayne,1,1,7,5,9
+G2 Esports,Vi,1,1,3,2,4
+G2 Esports,Viktor,1,1,4,5,11
+G2 Esports,Warwick,1,0,9,4,8
+G2 Esports,Xayah,1,1,5,4,9
+G2 Esports,Ziggs,1,0,1,1,3
+Hanwha Life Esports,Camille,5,3,17,29,38
+Hanwha Life Esports,Ziggs,5,3,21,16,33
+Hanwha Life Esports,Ahri,3,2,19,5,22
+Hanwha Life Esports,Ambessa,3,3,12,13,27
+Hanwha Life Esports,Caitlyn,3,3,21,6,27
+Hanwha Life Esports,Dr. Mundo,3,3,13,2,17
+Hanwha Life Esports,Naafiri,3,2,15,11,21
+Hanwha Life Esports,Rumble,3,1,12,8,16
+Hanwha Life Esports,Vi,3,1,13,11,27
+Hanwha Life Esports,Yone,3,1,8,10,18
+Hanwha Life Esports,Anivia,2,1,3,6,12
+Hanwha Life Esports,Aurora,2,1,11,4,10
+Hanwha Life Esports,Bard,2,2,2,2,38
+Hanwha Life Esports,Jarvan IV,2,2,4,9,41
+Hanwha Life Esports,Karma,2,2,2,2,32
+Hanwha Life Esports,Lucian,2,2,12,3,13
+Hanwha Life Esports,Lulu,2,1,3,8,25
+Hanwha Life Esports,Milio,2,2,1,1,32
+Hanwha Life Esports,Miss Fortune,2,1,10,8,7
+Hanwha Life Esports,Nocturne,2,1,2,8,17
+Hanwha Life Esports,Orianna,2,1,7,6,20
+Hanwha Life Esports,Qiyana,2,1,6,14,14
+Hanwha Life Esports,Rakan,2,0,0,6,15
+Hanwha Life Esports,Swain,2,2,11,7,19
+Hanwha Life Esports,Sylas,2,2,20,5,19
+Hanwha Life Esports,Trundle,2,2,10,6,19
+Hanwha Life Esports,Viktor,2,2,13,0,9
+Hanwha Life Esports,Aatrox,1,1,1,0,11
+Hanwha Life Esports,Annie,1,0,0,5,4
+Hanwha Life Esports,Ashe,1,1,4,4,10
+Hanwha Life Esports,Blitzcrank,1,1,2,0,14
+Hanwha Life Esports,Cassiopeia,1,1,5,0,3
+Hanwha Life Esports,Jax,1,0,1,5,4
+Hanwha Life Esports,Jayce,1,1,1,2,6
+Hanwha Life Esports,Jhin,1,0,2,3,1
+Hanwha Life Esports,Kalista,1,1,5,1,11
+Hanwha Life Esports,Kog'Maw,1,0,1,7,4
+Hanwha Life Esports,LeBlanc,1,1,7,1,6
+Hanwha Life Esports,Lee Sin,1,1,8,4,12
+Hanwha Life Esports,Mel,1,1,3,2,6
+Hanwha Life Esports,Nautilus,1,0,0,4,10
+Hanwha Life Esports,Nidalee,1,1,4,1,8
+Hanwha Life Esports,Olaf,1,0,2,6,1
+Hanwha Life Esports,Pantheon,1,1,5,4,11
+Hanwha Life Esports,Rell,1,0,0,7,2
+Hanwha Life Esports,Ryze,1,0,0,2,4
+Hanwha Life Esports,Seraphine,1,1,2,2,19
+Hanwha Life Esports,Shen,1,1,0,1,7
+Hanwha Life Esports,Sion,1,1,3,1,9
+Hanwha Life Esports,Skarner,1,1,3,1,4
+Hanwha Life Esports,Syndra,1,1,8,1,11
+Hanwha Life Esports,Twisted Fate,1,1,7,1,12
+Hanwha Life Esports,Varus,1,0,4,4,3
+Hanwha Life Esports,Wukong,1,0,2,6,3
+Hanwha Life Esports,Xayah,1,0,5,2,1
+Hanwha Life Esports,Xin Zhao,1,0,0,7,4
+Hanwha Life Esports,Yorick,1,0,3,7,8
+Hanwha Life Esports,Yunara,1,1,4,6,12
+Hanwha Life Esports,Zaahen,1,0,2,7,4
+Karmine Corp,Camille,2,0,8,14,9
+Karmine Corp,Cassiopeia,2,1,12,2,20
+Karmine Corp,Ezreal,2,0,11,5,12
+Karmine Corp,Gnar,2,1,13,4,10
+Karmine Corp,Naafiri,2,1,12,11,15
+Karmine Corp,Orianna,2,1,8,4,16
+Karmine Corp,Qiyana,2,0,9,11,10
+Karmine Corp,Renekton,2,1,7,11,14
+Karmine Corp,Rumble,2,1,9,7,20
+Karmine Corp,Seraphine,2,0,2,11,22
+Karmine Corp,Sion,2,0,3,6,10
+Karmine Corp,Taliyah,2,1,8,4,13
+Karmine Corp,Varus,2,0,1,8,8
+Karmine Corp,Wukong,2,1,12,5,12
+Karmine Corp,Alistar,1,0,0,7,6
+Karmine Corp,Anivia,1,0,2,5,8
+Karmine Corp,Annie,1,0,1,1,6
+Karmine Corp,Ashe,1,0,1,8,10
+Karmine Corp,Bard,1,1,0,5,16
+Karmine Corp,Caitlyn,1,1,8,2,8
+Karmine Corp,Jarvan IV,1,0,3,8,12
+Karmine Corp,Lulu,1,1,1,2,15
+Karmine Corp,Neeko,1,0,1,5,2
+Karmine Corp,Rell,1,1,2,0,21
+Karmine Corp,Ryze,1,0,0,3,2
+Karmine Corp,Vayne,1,0,1,4,3
+Karmine Corp,Vi,1,1,6,1,14
+Karmine Corp,Xin Zhao,1,0,2,4,7
+Karmine Corp,Yunara,1,1,4,3,10
+Karmine Corp,Zeri,1,1,13,1,9
+Karmine Corp,Ziggs,1,0,1,2,4
+LYON,Viktor,5,4,25,16,39
+LYON,Ezreal,4,4,22,4,35
+LYON,Lee Sin,4,3,14,6,36
+LYON,Gnar,3,3,12,7,22
+LYON,Jayce,3,2,11,19,19
+LYON,Varus,3,3,18,3,12
+LYON,Ziggs,3,2,19,7,22
+LYON,Alistar,2,2,0,2,28
+LYON,Ambessa,2,0,5,11,12
+LYON,Camille,2,2,3,11,24
+LYON,Jarvan IV,2,2,8,4,22
+LYON,Nocturne,2,1,5,8,13
+LYON,Pyke,2,0,9,9,12
+LYON,Renekton,2,2,8,6,12
+LYON,Ryze,2,1,10,4,15
+LYON,Shen,2,0,2,6,8
+LYON,Skarner,2,1,6,11,22
+LYON,Sylas,2,1,7,5,8
+LYON,Taliyah,2,1,4,5,5
+LYON,Trundle,2,2,6,1,20
+LYON,Xin Zhao,2,1,5,7,8
+LYON,Ahri,1,1,2,1,7
+LYON,Akali,1,1,10,0,7
+LYON,Annie,1,0,0,3,6
+LYON,Bard,1,1,3,4,16
+LYON,Caitlyn,1,1,11,0,8
+LYON,Cassiopeia,1,0,5,3,3
+LYON,Galio,1,1,1,5,11
+LYON,Gragas,1,1,1,4,7
+LYON,Gwen,1,1,4,6,6
+LYON,Jhin,1,0,3,3,6
+LYON,K'Sante,1,0,2,4,4
+LYON,Karma,1,1,0,1,14
+LYON,Kog'Maw,1,1,2,1,8
+LYON,Leona,1,1,0,3,13
+LYON,Lucian,1,1,8,3,8
+LYON,Lulu,1,1,0,1,13
+LYON,Mel,1,0,0,4,0
+LYON,Milio,1,1,1,1,18
+LYON,Nautilus,1,0,0,2,9
+LYON,Neeko,1,1,3,5,9
+LYON,Olaf,1,1,2,0,5
+LYON,Pantheon,1,0,2,4,4
+LYON,Poppy,1,0,1,7,8
+LYON,Qiyana,1,0,4,7,7
+LYON,Rell,1,1,0,3,11
+LYON,Renata Glasc,1,0,0,4,3
+LYON,Sivir,1,0,6,1,3
+LYON,Syndra,1,1,3,5,11
+LYON,Tristana,1,0,5,3,1
+LYON,Wukong,1,1,5,3,11
+LYON,Xayah,1,0,1,6,2
+LYON,Zaahen,1,0,1,4,3
+T1,Camille,4,2,6,19,35
+T1,Lee Sin,4,3,14,18,34
+T1,Mel,4,3,30,12,25
+T1,Vi,4,4,11,18,32
+T1,Ambessa,3,2,9,9,13
+T1,Annie,3,2,1,7,19
+T1,Caitlyn,3,2,36,9,18
+T1,Cassiopeia,3,2,12,7,18
+T1,Gnar,3,2,7,8,20
+T1,Jarvan IV,3,3,6,7,35
+T1,Jayce,3,3,12,7,18
+T1,Pyke,3,2,8,10,28
+T1,Ryze,3,2,10,8,13
+T1,Taliyah,3,2,6,6,20
+T1,Wukong,3,1,13,10,25
+T1,Yorick,3,2,3,15,9
+T1,Bard,2,2,1,10,35
+T1,Galio,2,0,5,12,16
+T1,Kalista,2,2,18,7,12
+T1,Lucian,2,2,26,9,15
+T1,Lulu,2,1,0,2,17
+T1,Lux,2,1,3,5,31
+T1,Milio,2,2,2,6,36
+T1,Nocturne,2,1,10,9,22
+T1,Orianna,2,2,9,1,18
+T1,Renata Glasc,2,2,0,12,29
+T1,Renekton,2,1,5,10,8
+T1,Syndra,2,2,9,6,21
+T1,Trundle,2,1,3,5,10
+T1,Xin Zhao,2,2,10,3,25
+T1,Zaahen,2,1,5,4,5
+T1,Zeri,2,2,19,4,7
+T1,Ahri,1,1,3,0,9
+T1,Akali,1,1,2,2,2
+T1,Ezreal,1,1,7,2,8
+T1,Gragas,1,1,4,3,12
+T1,Jhin,1,1,6,1,6
+T1,K'Sante,1,1,1,3,9
+T1,Kai'Sa,1,0,3,3,0
+T1,Leona,1,0,0,2,1
+T1,Lissandra,1,1,2,8,18
+T1,Naafiri,1,0,3,3,1
+T1,Nautilus,1,1,0,5,6
+T1,Olaf,1,0,8,9,7
+T1,Rakan,1,1,0,1,20
+T1,Rumble,1,1,3,3,6
+T1,Senna,1,0,1,1,1
+T1,Sylas,1,1,6,4,15
+T1,Varus,1,1,4,6,8
+T1,Xayah,1,1,13,4,7
+T1,Yunara,1,0,1,2,1
+T1,Yuumi,1,1,0,2,12
+T1,Ziggs,1,0,9,1,8
+Team Liquid,Nocturne,3,1,6,12,32
+Team Liquid,Rell,3,2,3,11,41
+Team Liquid,Renekton,3,2,12,4,12
+Team Liquid,Varus,3,1,22,11,19
+Team Liquid,Akali,2,1,13,6,4
+Team Liquid,Bard,2,1,3,6,22
+Team Liquid,Galio,2,0,3,7,8
+Team Liquid,Gnar,2,1,8,7,7
+Team Liquid,Nautilus,2,1,3,5,26
+Team Liquid,Ornn,2,2,2,6,21
+Team Liquid,Pantheon,2,2,7,11,16
+Team Liquid,Rumble,2,0,6,6,19
+Team Liquid,Ryze,2,1,11,4,14
+Team Liquid,Senna,2,1,9,5,27
+Team Liquid,Yasuo,2,1,4,11,14
+Team Liquid,Ahri,1,1,6,3,9
+Team Liquid,Alistar,1,0,1,8,21
+Team Liquid,Caitlyn,1,0,1,7,3
+Team Liquid,Jarvan IV,1,0,2,4,6
+Team Liquid,Kai'Sa,1,0,2,3,6
+Team Liquid,Lee Sin,1,1,13,0,8
+Team Liquid,Lucian,1,1,8,4,8
+Team Liquid,Mel,1,1,6,2,8
+Team Liquid,Naafiri,1,0,2,2,0
+Team Liquid,Neeko,1,0,0,2,9
+Team Liquid,Olaf,1,1,8,3,7
+Team Liquid,Orianna,1,1,8,0,8
+Team Liquid,Poppy,1,0,3,1,12
+Team Liquid,Rakan,1,0,0,5,1
+Team Liquid,Renata Glasc,1,1,0,5,17
+Team Liquid,Shyvana,1,1,7,0,3
+Team Liquid,Sylas,1,0,8,7,19
+Team Liquid,Taliyah,1,0,9,4,8
+Team Liquid,Tristana,1,1,4,3,7
+Team Liquid,Twisted Fate,1,1,7,4,12
+Team Liquid,Viktor,1,1,3,1,5
+Team Liquid,Wukong,1,0,2,4,8
+Team Liquid,Xayah,1,0,0,4,2
+Team Liquid,Xin Zhao,1,1,6,3,8
+Team Liquid,Zaahen,1,0,4,1,2
+Team Liquid,Ziggs,1,1,2,1,16
+Team Secret Whales,Caitlyn,3,1,6,8,19
+Team Secret Whales,Elise,3,1,5,9,19
+Team Secret Whales,Lee Sin,3,1,12,5,13
+Team Secret Whales,Naafiri,3,0,8,11,7
+Team Secret Whales,Aurora,2,0,2,8,7
+Team Secret Whales,Bard,2,0,1,4,7
+Team Secret Whales,Ezreal,2,1,7,1,11
+Team Secret Whales,Karma,2,1,1,3,19
+Team Secret Whales,Nautilus,2,1,1,6,28
+Team Secret Whales,Ryze,2,1,11,5,13
+Team Secret Whales,Sion,2,0,5,6,7
+Team Secret Whales,Sylas,2,1,4,2,9
+Team Secret Whales,Volibear,2,0,10,10,7
+Team Secret Whales,Xin Zhao,2,1,4,4,15
+Team Secret Whales,Dr. Mundo,1,1,6,0,7
+Team Secret Whales,Hwei,1,0,3,5,3
+Team Secret Whales,Jarvan IV,1,0,5,5,8
+Team Secret Whales,Jax,1,0,1,5,1
+Team Secret Whales,Jhin,1,0,0,1,9
+Team Secret Whales,Kai'Sa,1,0,5,2,2
+Team Secret Whales,Miss Fortune,1,0,1,3,1
+Team Secret Whales,Olaf,1,1,7,1,12
+Team Secret Whales,Orianna,1,0,4,4,1
+Team Secret Whales,Ornn,1,0,0,5,2
+Team Secret Whales,Rell,1,0,1,3,3
+Team Secret Whales,Renekton,1,0,1,7,1
+Team Secret Whales,Senna,1,1,2,1,23
+Team Secret Whales,Sett,1,1,5,0,7
+Team Secret Whales,Sivir,1,0,1,2,1
+Team Secret Whales,Vex,1,0,4,4,2
+Team Secret Whales,Viktor,1,1,4,4,2
+Team Secret Whales,Yorick,1,1,3,4,8
+Top Esports,Hwei,2,0,3,5,7
+Top Esports,Jarvan IV,2,1,8,7,21
+Top Esports,Sion,2,0,3,8,6
+Top Esports,Wukong,2,0,6,11,7
+Top Esports,Yone,2,0,7,8,5
+Top Esports,Ziggs,2,0,8,13,6
+Top Esports,Ahri,1,1,3,0,7
+Top Esports,Ambessa,1,1,8,1,3
+Top Esports,Aphelios,1,0,2,7,3
+Top Esports,Ashe,1,0,3,3,2
+Top Esports,Aurora,1,1,11,0,9
+Top Esports,Cassiopeia,1,1,4,0,6
+Top Esports,Ezreal,1,1,5,2,10
+Top Esports,Gnar,1,0,0,5,3
+Top Esports,Jayce,1,0,0,5,3
+Top Esports,Jhin,1,0,4,2,6
+Top Esports,Karma,1,0,1,2,6
+Top Esports,Lulu,1,1,2,0,13
+Top Esports,Maokai,1,0,3,5,6
+Top Esports,Mel,1,0,5,5,1
+Top Esports,Naafiri,1,1,4,0,5
+Top Esports,Nautilus,1,1,0,3,11
+Top Esports,Neeko,1,1,2,3,17
+Top Esports,Nocturne,1,0,2,3,4
+Top Esports,Ornn,1,0,1,8,5
+Top Esports,Pantheon,1,0,1,8,5
+Top Esports,Pyke,1,0,0,6,4
+Top Esports,Qiyana,1,0,4,3,3
+Top Esports,Rell,1,0,0,7,6
+Top Esports,Renekton,1,1,1,4,10
+Top Esports,Rumble,1,1,3,2,6
+Top Esports,Ryze,1,0,1,5,3
+Top Esports,Seraphine,1,0,0,4,5
+Top Esports,Syndra,1,0,5,2,3
+Top Esports,Thresh,1,0,0,6,4
+Top Esports,Tristana,1,0,2,6,3
+Top Esports,Varus,1,1,1,4,3
+Top Esports,Vi,1,1,0,0,9
+Top Esports,Yunara,1,1,7,1,4
