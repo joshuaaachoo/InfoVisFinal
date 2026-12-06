@@ -1,0 +1,50 @@
+# ---- Keep these committed (the site needs them) -------------------------------
+# data/teams.csv, data/champions.csv, data/team_champions.csv, data/exclusions.txt
+# Do NOT ignore data/: GitHub Pages loads those CSV files at runtime.
+
+# ---- Raw source tables --------------------------------------------------------
+# prepare_data.py reads these from raw/. They are small, so committing them makes the
+# pipeline reproducible. Uncomment the next line if you would rather not redistribute
+# the Kaggle files (check the dataset's license).
+# raw/
+
+# ---- macOS / Windows / Linux --------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*~
+
+# ---- Editors / IDEs -----------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- Python (prepare_data.py) -------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---- Node (only if you add local tooling or tests) ----------------------------
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ---- Secrets and local config -------------------------------------------------
+.env
+.env.*
+
+# ---- Scratch files ------------------------------------------------------------
+Screenshot*.png
+Screen Shot*.png
+*.log
+*.tmp
+*.bak
