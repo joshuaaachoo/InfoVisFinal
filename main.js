@@ -1,6 +1,6 @@
 // main.js -- load data, handle events, and re-render every view when state changes.
 import { getState, setState, subscribe, toggleChampion, resetSelection } from "./state.js";
-import { buildModel, championRows, pct } from "./summaries.js";
+import { buildModel, championRows, pct, gapWords } from "./summaries.js";
 import { createTeamScatter } from "./teamScatter.js";
 import { createTreemap } from "./treemap.js";
 import { createPlaystyle } from "./playstyle.js";
@@ -23,8 +23,8 @@ function showReadout(state, model, ctx) {
   const t = model.teams.find(d => d.team === state.selectedTeam);
   const c = model.champions.find(d => d.champion === state.selectedChampion);
   if (t) {
-    parts.push(`${t.team}: ${t.win_rate}% win rate, K/D ${t.kd}, ${t.games_played} games, ` +
-      `average game ${t.avg_game_duration_min} min.`);
+    parts.push(`${t.team}: ${t.win_rate}% win rate (rank ${t.win_rank}), K/D ${t.kd} (rank ${t.kd_rank}), ${t.games_played} games, ` +
+      `average game ${t.avg_game_duration_min} min. It sits ${gapWords(t.rank_gap)}.`);
   }
   if (c) {
     const mine = ctx.mode === "team" && ctx.rows.find(d => d.champion === c.champion);

@@ -35,6 +35,11 @@ const SHORT = {
 };
 export const shortName = t => SHORT[t] || (t.length <= 5 ? t : t.split(/\s+/).map(w => w[0]).join("").toUpperCase());
 
+// Rank gap = K/D rank minus win-rate rank. Positive: the team ranks higher in win rate than in K/D.
+export const gapText = g => (g > 0 ? `▲${g}` : g < 0 ? `▼${-g}` : "±0");
+export const gapWords = g => (g === 0 ? "the same place in win rate as in K/D"
+  : `${Math.abs(g)} place${Math.abs(g) === 1 ? "" : "s"} ${g > 0 ? "higher" : "lower"} in win rate than in K/D`);
+
 export const isLowSample = (d, minGames) => d.games_played < minGames;
 
 export function ordinal(n) {

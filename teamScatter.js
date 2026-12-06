@@ -1,5 +1,5 @@
 // teamScatter.js -- win rate vs kill/death ratio, one point per team.
-import { placeLabels } from "./summaries.js";
+import { placeLabels, gapText, gapWords } from "./summaries.js";
 
 const W = 600, H = 400, M = { t: 14, r: 24, b: 48, l: 52 };
 
@@ -20,8 +20,9 @@ export function createTeamScatter(el, { teams }, { onTeamSelect }) {
 
   svg.append("line").attr("class", "ref").attr("x1", x(1)).attr("x2", x(1)).attr("y1", M.t).attr("y2", H - M.b);
   svg.append("line").attr("class", "ref").attr("x1", M.l).attr("x2", W - M.r).attr("y1", y(50)).attr("y2", y(50));
-  svg.append("text").attr("class", "note").attr("x", M.l + 6).attr("y", M.t + 12).text("Won more than K/D suggests");
-  svg.append("text").attr("class", "note").attr("x", W - M.r - 6).attr("y", H - M.b - 8).attr("text-anchor", "end").text("Won less than K/D suggests");
+  // the two corners no team falls in carry the key for the rank-gap labels
+  svg.append("text").attr("class", "note").attr("x", M.l + 6).attr("y", M.t + 12).text("▲n: ranks n places higher in win rate than in K/D");
+  svg.append("text").attr("class", "note").attr("x", W - M.r - 6).attr("y", H - M.b - 8).attr("text-anchor", "end").text("▼n: ranks n places lower in win rate than in K/D");
 
   // size legend
   const lg = svg.append("g").attr("class", "size-legend");
@@ -33,14 +34,14 @@ export function createTeamScatter(el, { teams }, { onTeamSelect }) {
   });
 
   const rows = [...teams].sort((a, b) => b.games_played - a.games_played);
-  const pts = rows.map(d => ({ id: d.team, x: x(d.kd), y: y(d.win_rate), r: r(d.games_played), text: d.team }));
+  const pts = rows.map(d => ({ id: d.team, x: x(d.kd), y: y(d.win_rate), r: r(d.games_played), text: `${d.team} ${gapText(d.rank_gap)}` }));
   const labels = placeLabels(pts, pts, { x0: M.l, x1: W - 4, y0: M.t, y1: H - M.b });
 
   const select = (e, d) => onTeamSelect(d.team);
   const dots = svg.append("g").selectAll("circle").data(rows).join("circle")
     .attr("class", "dot").attr("cx", d => x(d.kd)).attr("cy", d => y(d.win_rate)).attr("r", d => r(d.games_played))
     .attr("tabindex", 0).attr("role", "button")
-    .attr("aria-label", d => `${d.team}: ${d.win_rate}% win rate, kill/death ${d.kd}, ${d.games_played} games`)
+    .attr("aria-label", d => `${d.team}: ${d.win_rate}% win rate, kill/death ${d.kd}, ${d.games_played} games, ${gapWords(d.rank_gap)}`)
     .on("click", select)
     .on("keydown", (e, d) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(e, d); } });
   dots.append("title").text(d =>

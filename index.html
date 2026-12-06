@@ -12,6 +12,19 @@
     <p class="lede">Which teams won more or fewer games than their kills suggest, and did the most contested champions actually win?</p>
   </header>
 
+  <details class="intro" open>
+    <summary>About this dashboard</summary>
+    <p><strong>Purpose.</strong> Explore how the 11 teams and 101 champions at the 2026 League of Legends Mid-Season Invitational (MSI) performed across its 71 games.</p>
+    <p><strong>Audience.</strong> Esports fans and analysts who want to see what separated the stronger teams and which champions defined the event.</p>
+    <p><strong>Tasks.</strong></p>
+    <ol>
+      <li><strong>Compare</strong> teams' win rates with their kill/death ratios to see who won more or fewer games than their kills suggest.</li>
+      <li><strong>Relate</strong> game length and kill pace to winning.</li>
+      <li><strong>Find and check</strong> the most contested champions, then see whether they actually won.</li>
+    </ol>
+    <p><strong>How to use it.</strong> Click any team dot, champion tile or champion point to select it. Click it again, press Reset or press Escape to clear. Selecting a team shows only the champions that team played, with that team's own results.</p>
+  </details>
+
   <div class="controls" role="group" aria-label="Controls">
     <label for="min-games">Fade champions with fewer than <output id="min-games-out" for="min-games">5</output> games</label>
     <input type="range" id="min-games" min="1" max="10" step="1" value="5">
@@ -24,24 +37,26 @@
   <p id="filter-note" class="readout" aria-live="polite"></p>
 
   <main class="grid">
+    <h2 class="row-label">Question 1: Which teams won more or fewer games than their kills suggest, and what playstyle goes with winning?</h2>
     <section class="panel" aria-labelledby="h-team">
-      <h2 id="h-team">1. Team scatterplot</h2>
-      <p class="hint">Win rate vs. kill/death ratio. Size = games played. Click a team to filter the treemap and champion scatterplot.</p>
+      <h3 id="h-team">1. Team scatterplot</h3>
+      <p class="hint">Win rate vs. kill/death ratio. Size = games played. ▲/▼ = places higher/lower in win-rate rank than in K/D rank. Click a team to filter the champion views.</p>
       <div id="team-scatter" class="view"></div>
     </section>
     <section class="panel" aria-labelledby="h-play">
-      <h2 id="h-play">2. Playstyle panel</h2>
+      <h3 id="h-play">2. Playstyle panel</h3>
       <p class="hint">Every team is a dot. Click one to select it, same as in the team scatterplot.</p>
       <div id="playstyle" class="view"></div>
     </section>
+    <h2 class="row-label">Question 2: Which champions were most contested, and did they actually win? <span>Select a team above to see only its champions here.</span></h2>
     <section class="panel" aria-labelledby="h-tree">
-      <h2 id="h-tree">3. Champion treemap</h2>
+      <h3 id="h-tree">3. Champion treemap</h3>
       <p class="hint" id="treemap-hint"></p>
       <div id="treemap" class="view"></div>
       <div id="treemap-legend" class="legend"></div>
     </section>
     <section class="panel" aria-labelledby="h-champ">
-      <h2 id="h-champ">4. Champion scatterplot</h2>
+      <h3 id="h-champ">4. Champion scatterplot</h3>
       <p class="hint" id="champ-hint"></p>
       <div id="champion-scatter" class="view view-short"></div>
     </section>
